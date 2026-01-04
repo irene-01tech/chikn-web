@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHIK'n - Taste the Crunch, Love the Flavor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="alert-container" id="alertContainer"></div>
+
+    <header>
+        <div class="logo">CHIK'n</div>
+        <nav class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+            <button class="signup-btn" onclick="openModal()">Sign up</button>
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobileMenu">
+        <a href="#home" onclick="closeMobileMenu()">Home</a>
+        <a href="#menu" onclick="closeMobileMenu()">Menu</a>
+        <a href="#about" onclick="closeMobileMenu()">About Us</a>
+        <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+        <button class="signup-btn" onclick="openModal(); closeMobileMenu();">Sign up</button>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Taste the crunch, love the flavor!</h1>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="showAlert('success', 'Order started! Check our menu.')">Order Now</button>
+                <button class="btn-secondary" onclick="showAlert('info', 'Learn more about our fresh ingredients and quality.')" style="color: orange;">Explore</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="why-choose" id="menu">
+        <h2>WHY CHOOSE US</h2>
+        <div class="features">
+            <div class="feature-card" onclick="showAlert('success', 'Fresh crispy chicken delivered to your door!')">
+                <div class="feature-image">
+                    <img src="chikn1.jpeg" alt="Freshly cooked">
+                </div>
+                <h3>Freshly cooked daily</h3>
+                <p>Every bite made with love</p>
+            </div>
+            <div class="feature-card" onclick="showAlert('success', 'Fast delivery in your area!')">
+                <div class="feature-image">
+                    <img src="location.jpeg" alt="Fast Delivery">
+                </div>
+                <h3>Fast Delivery</h3>
+                <p>Delivery anywhere in the world</p>
+            </div>
+            <div class="feature-card" onclick="showAlert('success', 'Hot and delicious, always!')">
+                <div class="feature-image">
+                    <img src="chikn2.jpeg" alt="Always Hot">
+                </div>
+                <h3>Always Hot</h3>
+                <p>Delivery anywhere in the world</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>CHIK'n - Always Here For You</h2>
+            <p>CHIK'n is always here for you, serving fresh, juicy, and crispy chicken made with love, bold spices, and quality ingredients, bringing comforting flavors to your table whether you're grabbing a quick bite, enjoying a relaxed meal, or satisfying late-night cravings, because every experience you'll want to come back for more.At CHIK'n, it's not just chicken — it's an experience you'll love, share, and remember.</p>
+            <button class="btn-primary" onclick="openModal()" style="margin-top: 20px;">Order Now</button>
+        </div>
+        <div class="about-image">
+            <img src="chikn3.jpeg" alt="Crispy Chicken">
+        </div>
+    </section>
+
+    <!-- Specials Section -->
+    <section class="specials">
+        <h2>Specials Dishes</h2>
+        <div class="specials-grid">
+            <div class="special-card" onclick="showAlert('success', 'Crispy Delight Chicken added to cart!')">
+                <div class="special-image">
+                    <img src="chikn3.jpeg" alt="Crispy Delight">
+                </div>
+                <div class="special-info">
+                    <h3>Crispy Delight Chicken</h3>
+                    <div class="special-price">$10</div>
+                    <button class="order-btn">Order Now</button>
+                </div>
+            </div>
+            <div class="special-card" onclick="showAlert('success', 'Crispy Delight Chicken added to cart!')">
+                <div class="special-image">
+                    <img src="chikn3.jpeg" alt="Crispy Delight">
+                </div>
+                <div class="special-info">
+                    <h3>Crispy Delight Chicken</h3>
+                    <div class="special-price">$10</div>
+                    <button class="order-btn">Order Now</button>
+                </div>
+            </div>
+            <div class="special-card" onclick="showAlert('success', 'Crispy Delight Chicken added to cart!')">
+                <div class="special-image">
+                    <img src="chikn3.jpeg" alt="Crispy Delight">
+                </div>
+                <div class="special-info">
+                    <h3>Crispy Delight Chicken</h3>
+                    <div class="special-price">$10</div>
+                    <button class="order-btn">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" style="background: linear-gradient(135deg, #ff7a00, #ffb347);">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#menu">Menu</a>
+            </div>
+            <div class="footer-section">
+                <h3>Policies</h3>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                  <a href="#">📍 24,Alimosho Estate</a>
+                <a href="tel:+2349031840700">📱 +2349031840700</a>
+                <a href="mailto:daromoladesewa2000@gmail.com">📧 daromoladesewa2000@gmail.com</a>
+                <div class="social-links">
+                     <a href="#">Follow us on : </a>
+                    <a href="#">📷 </a>
+                    <a href="#">🐦 </a>
+                    <a href="#">👍</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 CHIK'n. All rights reserved. Taste the crunch, love the flavor!</p>
+        </div>
+    </footer>
+
+  
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-header">Join CHIK'n</div>
+            <div class="modal-subtitle">Sign up to get exclusive deals and fast delivery</div>
+            
+            <form id="signupForm" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+234 XXX XXX XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Delivery Address</label>
+                    <input type="text" id="address" name="address" placeholder="Your address" required>
+                </div>
+                
+                <div class="modal-buttons">
+                    <button type="submit" class="submit-btn">Sign Up</button>
+                    <button type="button" class="cancel-btn" onclick="closeModal()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
